@@ -12,7 +12,9 @@ flutter run
 
 ## Deployment
 
-The source is published on GitHub. GitHub Pages deployment has not been
-configured yet.
+The source is on `main`; the live website is served from the `gh-pages` branch.
+After changing the app, rebuild the web output with the repository base path and
+publish the new `build/web` contents to `gh-pages`.
 
-Repository: <https://github.com/lyzatouy-prog/LYZA>
+- Portfolio: <https://lyzatouy-prog.github.io/LYZA/>
+- Repository: <https://github.com/lyzatouy-prog/LYZA>
