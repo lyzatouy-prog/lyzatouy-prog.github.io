@@ -16,7 +16,7 @@ class MyPortfolio extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Toypha Lyza | Portfolio',
+      title: 'Can we try again?',
 
       theme: ThemeData(
         useMaterial3: true,
