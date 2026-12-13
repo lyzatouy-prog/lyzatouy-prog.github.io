@@ -1,0 +1,6 @@
+2026/12/13-20:40:58.470 5f20 Creating DB C:\Users\DELL\AppData\Local\Temp\flutter_tools.34ecc6c9\flutter_tools_chrome_device.6d12c16b\Default\IndexedDB\https_www.credly.com_0.indexeddb.leveldb since it was missing.
+2026/12/13-20:40:58.476 5f20 Reusing MANIFEST C:\Users\DELL\AppData\Local\Temp\flutter_tools.34ecc6c9\flutter_tools_chrome_device.6d12c16b\Default\IndexedDB\https_www.credly.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/13-22:22:04.988 9fc Level-0 table #5: started
+2026/12/13-22:22:04.995 9fc Level-0 table #5: 940 bytes OK
+2026/12/13-22:22:04.997 9fc Delete type=0 #3
+2026/12/13-22:22:04.997 9fc Manual compaction at level-0 from (begin) .. (end); will stop at (end)
