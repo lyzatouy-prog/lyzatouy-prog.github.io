@@ -1,15 +1,18 @@
+import 'package:firebase_analytics/firebase_analytics.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import 'package:firebase_core/firebase_core.dart';
-import 'package:firebase_analytics/firebase_analytics.dart';
-
 import 'firebase_options.dart';
 
-Future<void> main(dynamic DefaultFirebaseOptions) async {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  // Firebase is only configured for the web build (see firebase_options.dart).
+  if (kIsWeb) {
+    await Firebase.initializeApp(options: DefaultFirebaseOptions.web);
+  }
 
   runApp(const MyPortfolio());
 }
@@ -26,6 +29,12 @@ class MyPortfolio extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Can we try again?',
+
+      // Track screen views in Firebase Analytics on the web build.
+      navigatorObservers: [
+        if (kIsWeb)
+          FirebaseAnalyticsObserver(analytics: FirebaseAnalytics.instance),
+      ],
 
       theme: ThemeData(
         useMaterial3: true,
