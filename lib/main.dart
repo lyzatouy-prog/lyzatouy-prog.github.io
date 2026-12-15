@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import 'package:firebase_core/firebase_core.dart';
+import 'package:firebase_analytics/firebase_analytics.dart';
+
+import 'firebase_options.dart';
+
 void main() {
   runApp(const MyPortfolio());
 }
@@ -364,10 +369,7 @@ class PortfolioFooter extends StatelessWidget {
 class HomeSection extends StatelessWidget {
   final bool isMobile;
 
-  const HomeSection({
-    super.key,
-    required this.isMobile,
-  });
+  const HomeSection({super.key, required this.isMobile});
 
   static const String _githubUrl = 'https://github.com/lyzatouy-prog';
   static const String _linkedInUrl =
@@ -385,9 +387,7 @@ class HomeSection extends StatelessWidget {
 
     if (!opened && context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text('Could not open $label. Please try again.'),
-        ),
+        SnackBar(content: Text('Could not open $label. Please try again.')),
       );
     }
   }
